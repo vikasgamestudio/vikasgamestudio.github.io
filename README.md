@@ -12,6 +12,7 @@ Live site: https://vikasgamestudio.github.io/
 | RingFury | [privacy](ringfury/privacy.html) | [terms](ringfury/terms.html) |
 | UnchainMee | [privacy](unchainmee/privacy.html) | [terms](unchainmee/terms.html) |
 | Fight Viral | [privacy](fightviral/privacy.html) | [terms](fightviral/terms.html) |
+| Man They Feared | [privacy](mantheyfeared/privacy.html) | [terms](mantheyfeared/terms.html) |
 
 The games collect no personal information. Ads are served by Google AdMob; see each privacy policy for details.
 
